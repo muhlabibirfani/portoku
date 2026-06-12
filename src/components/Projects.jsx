@@ -8,8 +8,8 @@ const projects = [
     title: 'Porftfolio Website',
     desc: 'website portfolio pribadi yang menampilkan proyek-proyek terbaik dengan desain modern, responsif, dan pengalaman pengguna yang menarik.',
     stack: ['React.js', 'Node.js', 'HTML', 'Tailwind CSS'],
-    github: '#',
-    demo: '#',
+    github: 'https://github.com/muhlabibirfani/portoku.git',
+    demo: 'https://muhlabib.vercel.app/',
   },
   {
     year: '2024',
@@ -17,8 +17,6 @@ const projects = [
     title: 'Website Penyewaan iPhone',
     desc: 'Sebuah website e-commerce untuk penyewaan iPhone dengan fitur katalog produk, sistem pemesanan, dan pembayaran online yang aman.',
     stack: ['PHP', 'MySQL', 'Bootstrap'],
-    github: '#',
-    demo: null,
   },
   {
     year: '2026',
@@ -26,8 +24,6 @@ const projects = [
     title: 'Creaont - Platform Penyedia Layanan Design',
     desc: 'Creaont adalah platform yang menghubungkan desainer grafis dengan klien yang membutuhkan layanan desain, menyediakan fitur pencarian, portofolio, dan sistem pemesanan yang efisien.',
     stack: ['Laravel', 'Dart', 'MySQL', 'Flutter'],
-    github: '#',
-    demo: '#',
   },
   {
     year: '2026',
@@ -35,8 +31,6 @@ const projects = [
     title: 'DoKu - Tools PDF Offline',
     desc: 'DoKu adalah aplikasi android yang memungkinkan pengguna untuk mengelola, mengedit, dan mengonversi file PDF secara offline dengan fitur-fitur seperti penggabungan, pemisahan, dan penandatanganan digital.',
     stack: ['Flutter', 'Dart',],
-    github: '#',
-    demo: '#',
   },
 ]
 
