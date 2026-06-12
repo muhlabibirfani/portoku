@@ -50,13 +50,13 @@ const DemoIcon = () => (
 
 function ProjectCard({ project }) {
   return (
-    <div className="group bg-white dark:bg-[#242220] border border-[rgba(42,40,37,0.08)] dark:border-[rgba(240,237,232,0.08)] rounded-[20px] p-8 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_2px_20px_rgba(42,40,37,0.08)] relative overflow-hidden">
+    <div className="group bg-white dark:bg-[#242220] border border-[rgba(42,40,37,0.08)] dark:border-[rgba(240,237,232,0.08)] rounded-2xl sm:rounded-[20px] p-5 sm:p-8 transition-all duration-300 hover:-translate-y-1 hover:shadow-[0_2px_20px_rgba(42,40,37,0.08)] relative overflow-hidden">
       {/* top accent line */}
       <div className="absolute top-0 left-0 right-0 h-[3px] bg-gradient-to-r from-[#4A5D4E] to-[#A87C66] opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
 
-      <div className="flex justify-between items-start mb-4">
+      <div className="flex flex-col gap-2 sm:flex-row sm:justify-between sm:items-start mb-4">
         <span className="text-[11px] text-[#A87C66] font-medium tracking-wide">{project.year}</span>
-        <span className="text-[11px] bg-[#F4F1EA] dark:bg-[#2E2B26] text-[#7A7570] dark:text-[#8A8680] px-3 py-1 rounded-full border border-[rgba(42,40,37,0.08)] dark:border-[rgba(240,237,232,0.08)]">
+        <span className="w-fit text-[11px] bg-[#F4F1EA] dark:bg-[#2E2B26] text-[#7A7570] dark:text-[#8A8680] px-3 py-1 rounded-full border border-[rgba(42,40,37,0.08)] dark:border-[rgba(240,237,232,0.08)]">
           {project.role}
         </span>
       </div>
@@ -79,7 +79,7 @@ function ProjectCard({ project }) {
         ))}
       </div>
 
-      <div className="flex gap-3">
+      <div className="flex flex-wrap gap-3">
         {project.github && (
           <a
             href={project.github}
@@ -105,7 +105,7 @@ export default function Projects() {
   const { ref, visible } = useReveal()
 
   return (
-    <section id="projects" className="relative isolate overflow-hidden py-20 px-8 bg-[#FAFAFA] dark:bg-[#1A1815]">
+    <section id="projects" className="relative isolate overflow-hidden py-14 sm:py-20 px-4 sm:px-6 lg:px-8 bg-[#FAFAFA] dark:bg-[#1A1815]">
       <ShootingStars count={8} />
       <div
         ref={ref}
@@ -114,11 +114,11 @@ export default function Projects() {
         <p className="text-[11px] tracking-[2.5px] uppercase text-[#A87C66] font-medium mb-3">
           Portfolio
         </p>
-        <h2 className="font-serif text-[clamp(1.8rem,3vw,2.4rem)] leading-[1.15] text-[#2A2825] dark:text-[#F0EDE8] mb-8">
+        <h2 className="font-serif text-[clamp(1.65rem,8vw,2.4rem)] leading-[1.15] text-[#2A2825] dark:text-[#F0EDE8] mb-8">
           Project pilihan
         </h2>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-4 sm:gap-6">
           {projects.map((project) => (
             <ProjectCard key={project.title} project={project} />
           ))}

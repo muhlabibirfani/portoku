@@ -1233,4 +1233,37 @@
       animation: none;
     }
   }
+
+  @media (max-width: 640px) {
+    .sun-orb {
+      right: -54px;
+      top: 96px;
+      width: 190px;
+      opacity: 0.82;
+    }
+
+    .season-sweep {
+      height: 42px;
+      opacity: 0.28;
+    }
+
+    .light-ribbon {
+      opacity: 0.36;
+    }
+
+    .floating-leaf,
+    .seasonal-particle {
+      scale: 0.82;
+    }
+
+    .night-moon {
+      right: -18px;
+      top: 88px;
+      width: 92px;
+    }
+
+    .night-canopy {
+      height: 34%;
+    }
+  }
 }
